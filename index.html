@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى توتي ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap');
+
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:linear-gradient(145deg,#160006,#4b0019,#180008);
+ color:#fff0f3;
+ font-family:'Cairo',sans-serif;
+ text-align:center;
+ min-height:100vh;
+ overflow-x:hidden;
+}
+.container{max-width:700px;margin:auto;padding:35px 20px}
+.rose{font-size:48px;margin-top:25px}
+h1{font-family:'Amiri',serif;font-size:48px;color:#ffb3c6;margin:12px 0}
+.subtitle{color:#ffd5df;font-size:16px}
+.card{
+ background:rgba(255,220,230,.08);
+ border:1px solid rgba(255,170,190,.35);
+ border-radius:22px;
+ padding:25px 18px;
+ margin:25px 0;
+ box-shadow:0 10px 35px #0005;
+}
+h2{font-family:'Amiri',serif;color:#ff9eb5;font-size:30px}
+.timer{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px 0}
+.unit{
+ background:#690021;
+ border:1px solid #ff8ca8;
+ border-radius:14px;
+ padding:13px;
+ min-width:75px;
+}
+.number{font-size:28px;font-weight:bold;color:#fff}
+.unit small{display:block;color:#ffc4d1}
+.message{font-family:'Amiri',serif;font-size:23px;line-height:2}
+.hidden{display:none}
+button{
+ background:linear-gradient(135deg,#ff547b,#a90035);
+ border:0;color:white;padding:14px 25px;
+ border-radius:30px;font-size:17px;font-family:inherit;
+ margin:10px;cursor:pointer;
+}
+.heart{color:#ff7899;font-size:24px}
+footer{padding:35px 10px;color:#e8a6b6;font-size:13px}
+</style>
+</head>
+<body>
+
+<div class="container">
+<div class="rose">🌹❤️🌹</div>
+<h1>إلى توتي</h1>
+<p class="subtitle">بداية سنة جديدة... وحكاية حلوة نتمنى تكمل معاكِ</p>
+
+<div class="card" id="countdown">
+<h2>باقي على مفاجأتك يا توتي</h2>
+<p>موعدنا مع أول يوم في 2027 ❤️</p>
+<div class="timer">
+<div class="unit"><span class="number" id="days">00</span><small>يوم</small></div>
+<div class="unit"><span class="number" id="hours">00</span><small>ساعة</small></div>
+<div class="unit"><span class="number" id="minutes">00</span><small>دقيقة</small></div>
+<div class="unit"><span class="number" id="seconds">00</span><small>ثانية</small></div>
+</div>
+<div class="heart">♥ ♥ ♥</div>
+</div>
+
+<div class="card hidden" id="surprise">
+<div class="rose">💐</div>
+<h2>كل عام وأنتِ أجمل أقداري</h2>
+<p class="message">
+إلى توتي الحلوة...<br>
+مع بداية سنة جديدة، نبي نقولك إن وجودك في حياتي من أجمل الحاجات اللي صارتلي.<br>
+نتمنى تكون سنتك مليانة فرح وراحة ونجاحات، وتكون كل أيامك حلوة زي قلبك.<br>
+يا رب تكون سنة تحققلك فيها كل أمنياتك، ونعيشوا فيها لحظات ما ننساوهاش.<br>
+<br>
+كل سنة وأنتِ قريبة لقلبي، وكل سنة وأنتِ بخير يا أجمل توتي. ❤️
+</p>
+<div class="heart">🌹 ❤️ 🌹</div>
+<button onclick="document.getElementById('extra').classList.toggle('hidden')">
+اضغطي هنا يا توتي 💌
+</button>
+<p id="extra" class="message hidden">
+أمنيتي في السنة الجديدة إن ضحكتك ما تغيبش، وإن الفرح يرافقك وين ما تمشي. ❤️
+</p>
+</div>
+
+<footer>صُنعت بكل الحب... إلى توتي ❤️</footer>
+</div>
+
+<script>
+const target = new Date("2027-01-01T00:00:00+02:00").getTime();
+
+function updateTimer(){
+ const now = Date.now();
+ const distance = target - now;
+
+ if(distance <= 0){
+  document.getElementById("countdown").classList.add("hidden");
+  document.getElementById("surprise").classList.remove("hidden");
+  return;
+ }
+
+ document.getElementById("days").textContent =
+  Math.floor(distance / 86400000).toString().padStart(2,"0");
+ document.getElementById("hours").textContent =
+  Math.floor((distance % 86400000) / 3600000).toString().padStart(2,"0");
+ document.getElementById("minutes").textContent =
+  Math.floor((distance % 3600000) / 60000).toString().padStart(2,"0");
+ document.getElementById("seconds").textContent =
+  Math.floor((distance % 60000) / 1000).toString().padStart(2,"0");
+}
+updateTimer();
+setInterval(updateTimer,1000);
+</script>
+
+</body>
+</html>
