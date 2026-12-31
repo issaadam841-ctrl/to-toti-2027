@@ -1,124 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>إلى توتي ❤️</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#18070b">
+<title>إلى توتي ❤️ | بداية حكاية جديدة</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap');
-
-*{box-sizing:border-box}
-body{
- margin:0;
- background:linear-gradient(145deg,#160006,#4b0019,#180008);
- color:#fff0f3;
- font-family:'Cairo',sans-serif;
- text-align:center;
- min-height:100vh;
- overflow-x:hidden;
-}
-.container{max-width:700px;margin:auto;padding:35px 20px}
-.rose{font-size:48px;margin-top:25px}
-h1{font-family:'Amiri',serif;font-size:48px;color:#ffb3c6;margin:12px 0}
-.subtitle{color:#ffd5df;font-size:16px}
-.card{
- background:rgba(255,220,230,.08);
- border:1px solid rgba(255,170,190,.35);
- border-radius:22px;
- padding:25px 18px;
- margin:25px 0;
- box-shadow:0 10px 35px #0005;
-}
-h2{font-family:'Amiri',serif;color:#ff9eb5;font-size:30px}
-.timer{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px 0}
-.unit{
- background:#690021;
- border:1px solid #ff8ca8;
- border-radius:14px;
- padding:13px;
- min-width:75px;
-}
-.number{font-size:28px;font-weight:bold;color:#fff}
-.unit small{display:block;color:#ffc4d1}
-.message{font-family:'Amiri',serif;font-size:23px;line-height:2}
-.hidden{display:none}
-button{
- background:linear-gradient(135deg,#ff547b,#a90035);
- border:0;color:white;padding:14px 25px;
- border-radius:30px;font-size:17px;font-family:inherit;
- margin:10px;cursor:pointer;
-}
-.heart{color:#ff7899;font-size:24px}
-footer{padding:35px 10px;color:#e8a6b6;font-size:13px}
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap');
+:root{--bg:#120609;--panel:#210b11;--red:#8f1830;--rose:#d94d69;--pink:#f4c4ce;--gold:#d9b477;--muted:#cbaeb5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#541322 0,#1a080e 42%,#100508 100%);color:#fff2f4;font-family:'Cairo',sans-serif;line-height:1.9;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:radial-gradient(#f4c4ce 1px,transparent 1px);background-size:31px 31px;z-index:-1}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:20px;flex-wrap:wrap;padding:12px;background:#16070be8;border-bottom:1px solid #6b2638;backdrop-filter:blur(12px)}nav a{color:#f1c5ce;text-decoration:none;font-size:.88rem}
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding:65px 20px 80px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"🌹";position:absolute;font-size:clamp(5rem,14vw,10rem);opacity:.13;filter:drop-shadow(0 0 20px #d94d69)}.hero:before{top:10%;right:4%;transform:rotate(24deg)}.hero:after{bottom:7%;left:5%;transform:rotate(-25deg)}
+.hero-inner{max-width:780px;position:relative;z-index:1}.eyebrow{letter-spacing:3px;color:var(--gold);font-size:.85rem}.hero h1{font:700 clamp(3.4rem,12vw,7.5rem)/1.2 'Amiri',serif;margin:12px 0;color:#ffe1e7;text-shadow:0 0 35px #d94d6966}.hero h2{font:400 clamp(1.5rem,5vw,2.6rem) 'Amiri',serif;color:#e8a5b3;margin:0 0 16px}.hero p{max-width:600px;margin:0 auto 28px;color:#e7cbd0}
+.btn{border:1px solid #c65b72;background:linear-gradient(135deg,#a51e3c,#651126);color:white;padding:12px 23px;border-radius:30px;font:600 1rem 'Cairo';cursor:pointer;box-shadow:0 8px 25px #0005;transition:.25s}.btn:hover{transform:translateY(-3px);filter:brightness(1.15)}
+section{max-width:950px;margin:0 auto;padding:65px 20px}.section-title{text-align:center;font:700 clamp(2rem,6vw,3.2rem) 'Amiri',serif;color:#f5c4ce;margin:0 0 10px}.sub{text-align:center;color:var(--muted);margin:0 auto 30px;max-width:650px}
+.letter{background:linear-gradient(145deg,#2b0d17,#19080e);border:1px solid #713044;border-radius:24px;padding:clamp(22px,5vw,48px);box-shadow:0 20px 60px #0005;position:relative}.letter:before{content:"✦";position:absolute;top:14px;left:20px;color:var(--gold);font-size:1.3rem}.letter p{font:400 1.28rem/2.2 'Amiri',serif;color:#f5dfe4;margin:0 0 15px}.signature{color:#e6a2b1;text-align:left;font:700 1.4rem 'Amiri'}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{background:#210b12;border:1px solid #64283a;border-radius:20px;padding:22px;text-align:center;min-height:190px}.card .emoji{font-size:2rem}.card h3{color:#f3bdc8;margin:8px 0}.card p{color:#d7b9c0;margin:0;font-size:.95rem}
+details{background:#210b12;border:1px solid #6b2a3d;border-radius:16px;margin:12px 0;overflow:hidden}summary{cursor:pointer;padding:16px 20px;color:#f4c4ce;font-weight:700;list-style:none}summary:after{content:"＋";float:left;color:var(--gold)}details[open] summary:after{content:"−"}details p{padding:0 20px 18px;margin:0;color:#e5cbd1}
+.activity{background:linear-gradient(140deg,#2c0d18,#1b080e);border:1px solid #773247;border-radius:22px;padding:25px;text-align:center}.choices{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:15px 0}.choice{background:#35101d;color:#f7d9df;border:1px solid #914258;border-radius:14px;padding:10px 16px;font:500 .95rem 'Cairo';cursor:pointer}.choice.active{background:#a52645;border-color:#ef9caf}.result{min-height:55px;color:#f5c2ce;margin-top:12px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.gallery div{aspect-ratio:1/1;border-radius:17px;background:linear-gradient(145deg,#7d1831,#270b14);display:grid;place-items:center;font-size:clamp(2.4rem,8vw,5rem);border:1px solid #9a4056}
+.final{text-align:center;padding-bottom:90px}.final h2{font:700 clamp(2.4rem,8vw,4.5rem) 'Amiri',serif;color:#f7c8d1;margin:0}.final p{color:#e6c4cb}.heart{color:#ef5878;animation:pulse 1.3s infinite;display:inline-block}@keyframes pulse{50%{transform:scale(1.25)}}
+footer{text-align:center;padding:22px;color:#a9858e;border-top:1px solid #49202c;font-size:.85rem}
+@media(max-width:560px){nav{gap:12px}nav a{font-size:.78rem}.gallery{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
-
-<div class="container">
-<div class="rose">🌹❤️🌹</div>
-<h1>إلى توتي</h1>
-<p class="subtitle">بداية سنة جديدة... وحكاية حلوة نتمنى تكمل معاكِ</p>
-
-<div class="card" id="countdown">
-<h2>باقي على مفاجأتك يا توتي</h2>
-<p>موعدنا مع أول يوم في 2027 ❤️</p>
-<div class="timer">
-<div class="unit"><span class="number" id="days">00</span><small>يوم</small></div>
-<div class="unit"><span class="number" id="hours">00</span><small>ساعة</small></div>
-<div class="unit"><span class="number" id="minutes">00</span><small>دقيقة</small></div>
-<div class="unit"><span class="number" id="seconds">00</span><small>ثانية</small></div>
-</div>
-<div class="heart">♥ ♥ ♥</div>
-</div>
-
-<div class="card hidden" id="surprise">
-<div class="rose">💐</div>
-<h2>كل عام وأنتِ أجمل أقداري</h2>
-<p class="message">
-إلى توتي الحلوة...<br>
-مع بداية سنة جديدة، نبي نقولك إن وجودك في حياتي من أجمل الحاجات اللي صارتلي.<br>
-نتمنى تكون سنتك مليانة فرح وراحة ونجاحات، وتكون كل أيامك حلوة زي قلبك.<br>
-يا رب تكون سنة تحققلك فيها كل أمنياتك، ونعيشوا فيها لحظات ما ننساوهاش.<br>
-<br>
-كل سنة وأنتِ قريبة لقلبي، وكل سنة وأنتِ بخير يا أجمل توتي. ❤️
-</p>
-<div class="heart">🌹 ❤️ 🌹</div>
-<button onclick="document.getElementById('extra').classList.toggle('hidden')">
-اضغطي هنا يا توتي 💌
-</button>
-<p id="extra" class="message hidden">
-أمنيتي في السنة الجديدة إن ضحكتك ما تغيبش، وإن الفرح يرافقك وين ما تمشي. ❤️
-</p>
-</div>
-
-<footer>صُنعت بكل الحب... إلى توتي ❤️</footer>
-</div>
-
+<nav><a href="#letter">رسالة</a><a href="#notes">كلام ليكِ</a><a href="#moments">أمنياتنا</a><a href="#play">فعالية صغيرة</a><a href="#song">أغنية ليكِ</a></nav>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">١ يناير ٢٠٢٧ · صفحة صغيرة بقلب كبير</div>
+  <h1>إلى توتي</h1>
+  <h2>كل سنة وإنتِ أجمل حكاياتي <span class="heart">♥</span></h2>
+  <p>مش مجرد سنة جديدة… هذي فرصة نبدأوها بكلمة حلوة، وابتسامة، وذكريات نتمنّى تصير أحلى من كل اللي فات.</p>
+  <a class="btn" href="#letter" style="display:inline-block;text-decoration:none">ابدئي الحكاية ↓</a>
+ </div>
+</header>
+<section id="letter">
+ <h2 class="section-title">من آدم… ليكِ ❤️</h2><p class="sub">رسالة كتبتها بكل محبة، وخليتها هنا باش ترجعي تقريها وقت ما تبي.</p>
+ <div class="letter">
+  <p>يا توتي،</p>
+  <p>مع أول أيام السنة الجديدة، نبي نقولك إن وجودك في حياتي حاجة نعتز بيها هلبا. نتمنى السنة هذي تجيبلك راحة بال، وضحكة ما تغيبش، وأيام تشبه قلبك الحلو.</p>
+  <p>مش لازم كل يوم يكون مثالي، المهم نلقوا في وسط زحمته سبب صغير يخلينا نبتسموا. ونتمنى نكون مرات من الأسباب هذي.</p>
+  <p>نبيها سنة مليانة حكايات حلوة، تفاصيل بسيطة، مفاجآت، وذكريات كل ما نتفكروها نقولوا: يا سلام على الأيام هذي.</p>
+  <p>وحتى لو فرّقتنا المسافات أو شغلتنا الأيام، خلي بالك ديما إن فيه شخص يتمنالك الخير من قلبه.</p>
+  <div class="signature">— آدم، بكل الحب ❤️</div>
+ </div>
+</section>
+<section id="notes">
+ <h2 class="section-title">حاجات نبيك تتذكريها 🌹</h2><p class="sub">رسائل صغيرة موزعة في يومك، وكل وحدة فيها أمنية ليكِ.</p>
+ <div class="cards">
+  <article class="card"><div class="emoji">🌷</div><h3>ابتسامتك</h3><p>نتمنى ما تفارقش وجهك، حتى في الأيام اللي تكون متعبة.</p></article>
+  <article class="card"><div class="emoji">✨</div><h3>أحلامك</h3><p>ربي يفتحلك كل باب حلو، وتشوفي تعبك يتحول لفرحة.</p></article>
+  <article class="card"><div class="emoji">🫂</div><h3>راحتك</h3><p>تستاهلي ناس تطمنك، وكلام يريح قلبك، وأيام هادية.</p></article>
+  <article class="card"><div class="emoji">📚</div><h3>حكاياتك</h3><p>نتمنى مكتبتك تكبر، وتلقّي روايات تخليك تنسي الوقت.</p></article>
+  <article class="card"><div class="emoji">☁️</div><h3>أيامك</h3><p>حتى الأيام العادية نتمنّاها تكون خفيفة ولطيفة عليكِ.</p></article>
+  <article class="card"><div class="emoji">❤️</div><h3>مكانتك</h3><p>خليك ديما عارفة إنك غالية، ومش محتاجة تثبتي هذا لحد.</p></article>
+ </div>
+</section>
+<section id="moments">
+ <h2 class="section-title">أمنياتي ليكِ في 2027 🌹</h2><p class="sub">ثمان أمنيات من قلبي، نتمنى تشوفيهم يتحققوا وحدة وحدة.</p>
+ <div class="cards">
+  <article class="card"><div class="emoji">🕊️</div><h3>راحة قلبك</h3><p>نتمنى ما تشيليش همّ أكبر من طاقتك، وتعيشي أيام هادية تطمّن قلبك.</p></article>
+  <article class="card"><div class="emoji">✨</div><h3>أحلامك</h3><p>كل حلم خبّيتيه في قلبك، نتمنى نشوفه يتحقق قدام عيونك.</p></article>
+  <article class="card"><div class="emoji">😊</div><h3>ضحكتك</h3><p>نتمنى تضحكي من قلبك، وتكون أيامك مليانة لحظات تستاهل الفرحة.</p></article>
+  <article class="card"><div class="emoji">🌟</div><h3>نجاحك</h3><p>نتمنى توصلي لكل مكان تحلمي بيه، وتفتخري بنفسك وبكل خطوة درتيها.</p></article>
+  <article class="card"><div class="emoji">🌷</div><h3>أيامك الصعبة</h3><p>نتمنى كل تعب يمرّ عليك يكون بعده جبر وفرحة أحلى.</p></article>
+  <article class="card"><div class="emoji">🤍</div><h3>الناس اللي حولك</h3><p>نتمنى ما يكونش في حياتك إلا اللي يقدّرك، ويحافظ على قلبك.</p></article>
+  <article class="card"><div class="emoji">🎁</div><h3>مفاجآتك</h3><p>نتمنى السنة تجيبلك حاجات حلوة ما كنتيش حتى متوقعتها.</p></article>
+  <article class="card"><div class="emoji">❤️</div><h3>أمنية من آدم</h3><p>نتمنى نكون سبب في ابتسامة من ابتساماتك، ونصنعوا مع بعض ذكريات حلوة ما تنسيهاش.</p></article>
+ </div>
+ <p class="sub" style="margin-top:28px;font:400 1.25rem/2 'Amiri',serif;color:#f2c1cb">مش نتمنى لكِ سنة مثالية، نتمنى لكِ سنة تشبه قلبك؛ دافية، جميلة، ومليانة حب. وكل ما فيها يكون أحنّ عليكِ من اللي فات. ❤️</p>
+</section>
+<section id="play">
+ <h2 class="section-title">اختاري أمنية 🎀</h2><p class="sub">فعالية صغيرة… اضغطي على اختيار، وخلي الرسالة تطلعلك.</p>
+ <div class="activity">
+  <div style="font-size:2.5rem">💌</div><h3 style="color:#f5c4ce;margin:0">شن نتمنّولك أكثر في 2027؟</h3>
+  <div class="choices">
+   <button class="choice" data-msg="نتمنالك سنة كلها نجاح، وتوصلي لكل هدف تعبتي عليه. ✨">النجاح</button>
+   <button class="choice" data-msg="نتمنالك راحة بال وطمأنينة، وقلب مرتاح ديما. 🌷">راحة البال</button>
+   <button class="choice" data-msg="نتمنالك ضحكات كثيرة وذكريات حلوة مع الناس اللي تحبيهم. ❤️">الفرحة</button>
+  </div>
+  <div class="result" id="result">اختاري أمنيتك… ❤️</div>
+ </div>
+</section>
+<section id="song">
+ <h2 class="section-title">أغنية ليكِ يا توتي 🎵</h2>
+ <p class="sub">فيه أغنية كل ما نسمعها تجيني في بالك… حبيت نخليها هني، باش كل ما تفتحيها تتذكّريني ❤️</p>
+ <div class="activity" style="max-width:650px;margin:auto">
+  <div style="font-size:2.8rem">🎧</div>
+  <h3 style="color:#f5c4ce;margin:5px 0">من أول دقيقة</h3>
+  <p style="color:#d7b9c0;margin:0 0 18px">إليسا × سعد لمجرد</p>
+  <a class="btn" href="https://www.youtube.com/watch?v=O--o-O-ABBw" target="_blank" rel="noopener noreferrer" style="display:inline-block;text-decoration:none">اسمعيها يا توتي ❤️</a>
+ </div>
+</section>
+<section>
+ <h2 class="section-title">رسائل مخبّية ليكِ 💗</h2><p class="sub">افتحي كل ظرف وقت ما تحبي.</p>
+ <details><summary>لما يكون يومك صعب</summary><p>خذي نفس وارفقي بروحك. مش مطلوب منك تكوني قوية طول الوقت، وربي يجعل بعد كل تعب فرحة.</p></details>
+ <details><summary>لما تحققي حاجة كنتِ تبيها</summary><p>وقتها افرحي بنفسك هلبا، لأنك تستاهلي تفتخري بكل خطوة وصلتك لهني. وأنا نتمنالك نجاح أكبر كل مرة.</p></details>
+ <details><summary>لما تشتاقي لكلمة حلوة</summary><p>إنتِ مش تفصيلة عابرة؛ وجودك يخلّي للحكاية طعم مختلف. ربي يحفظ ضحكتك وقلبك.</p></details>
+ <details><summary>آخر رسالة قبل ما تسكري الموقع</summary><p>كل عام وإنتِ بخير يا توتي. وإن شاء الله تكون السنة هذي بداية لحاجات أجمل مما تتخيلي. ❤️</p></details>
+</section>
+<section class="final">
+ <div class="gallery"><div>🌹</div><div>❤️</div><div>🌹</div></div>
+ <h2>سنة حلوة عليكِ يا توتي</h2>
+ <p>وإن شاء الله كل سنة نلقوا سبب جديد نفرحوا بيه.</p>
+ <div style="font:700 1.5rem 'Amiri';color:#e9a7b5">إلى توتي… من آدم <span class="heart">♥</span></div>
+</section>
+<footer>صُنعت بمحبة، خصيصاً لتوتي · 2027</footer>
 <script>
-const target = new Date("2027-01-01T00:00:00+02:00").getTime();
-
-function updateTimer(){
- const now = Date.now();
- const distance = target - now;
-
- if(distance <= 0){
-  document.getElementById("countdown").classList.add("hidden");
-  document.getElementById("surprise").classList.remove("hidden");
-  return;
- }
-
- document.getElementById("days").textContent =
-  Math.floor(distance / 86400000).toString().padStart(2,"0");
- document.getElementById("hours").textContent =
-  Math.floor((distance % 86400000) / 3600000).toString().padStart(2,"0");
- document.getElementById("minutes").textContent =
-  Math.floor((distance % 3600000) / 60000).toString().padStart(2,"0");
- document.getElementById("seconds").textContent =
-  Math.floor((distance % 60000) / 1000).toString().padStart(2,"0");
-}
-updateTimer();
-setInterval(updateTimer,1000);
+document.querySelectorAll('.choice').forEach(button=>button.addEventListener('click',()=>{
+ document.querySelectorAll('.choice').forEach(b=>b.classList.remove('active'));
+ button.classList.add('active');
+ document.getElementById('result').textContent=button.dataset.msg;
+}));
 </script>
-
 </body>
 </html>
